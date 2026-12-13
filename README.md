@@ -64,7 +64,7 @@ Desenvolvo interfaces, aplicações web, APIs e integrações. Gosto de criar e 
 
 [![Portfólio de Pedro Silva](./assets/portfolio-preview.jpg)](https://portfolio-phnsilva.vercel.app)
 
-**[Abrir portfólio →](https://portfolio-phnsilva.vercel.app)** · Capturas dos projetos, contexto de cada entrega e minha participação, em português e inglês.
+**[Abrir portfólio →](https://portfolio-phnsilva.vercel.app)** · Projetos em destaque, contexto e participação, em português e inglês.
 
 ## 🗂️ Coleções de projetos
 

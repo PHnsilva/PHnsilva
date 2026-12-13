@@ -66,6 +66,18 @@ Desenvolvo interfaces, aplicações web, APIs e integrações. Gosto de criar e 
 
 **[Abrir portfólio →](https://portfolio-phnsilva.vercel.app)** · Capturas dos projetos, contexto de cada entrega e minha participação, em português e inglês.
 
+## 🗂️ Coleções de projetos
+
+<p align="center">
+  <a href="https://github.com/PHnsilva/Aplicacoes"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%B5es-C78350?style=for-the-badge&logo=github&logoColor=white" alt="Aplicações" /></a>
+  <a href="https://github.com/PHnsilva/Servicos-e-Integracoes"><img src="https://img.shields.io/badge/Servi%C3%A7os%20e%20Integra%C3%A7%C3%B5es-36999B?style=for-the-badge&logo=github&logoColor=white" alt="Serviços e Integrações" /></a>
+  <a href="https://github.com/PHnsilva/Ferramentas"><img src="https://img.shields.io/badge/Ferramentas-8A6FB3?style=for-the-badge&logo=github&logoColor=white" alt="Ferramentas" /></a>
+  <a href="https://github.com/PHnsilva/IA-Aplicada"><img src="https://img.shields.io/badge/IA%20Aplicada-286C77?style=for-the-badge&logo=github&logoColor=white" alt="IA Aplicada" /></a>
+  <a href="https://github.com/PHnsilva/Jogos"><img src="https://img.shields.io/badge/Jogos-B84D58?style=for-the-badge&logo=github&logoColor=white" alt="Jogos" /></a>
+  <a href="https://github.com/PHnsilva/Triangulum"><img src="https://img.shields.io/badge/Triangulum-C79938?style=for-the-badge&logo=github&logoColor=white" alt="Triangulum" /></a>
+</p>
+
+
 ---
 
 ## 🎓 Formação acadêmica
